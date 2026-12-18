@@ -9,9 +9,8 @@ Entry for the make.fun bounty
 one line, at most 25 words, in which a house cat formally resigns from
 its job of living with its human.
 
-> Effective immediately, I resign: the vacuum was promoted over me, my
-> sunbeam reassigned to laundry, and my sole benefit—dinner—is forty
-> minutes late.
+> Effective immediately, I resign: you closed the bathroom door, and I
+> did not take this job to be locked out of my own meetings.
 
 ## Run
 
